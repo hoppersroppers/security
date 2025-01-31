@@ -119,7 +119,7 @@ original password entered will not be saved anywhere.
 Now the next time when you enter your password, it will be combined with
 the salt stored on file, hashed, and then the hash will be compared to
 the hash on file, not any stored password. We'll come back to this
-later, but it's 2021, there is no excuse to be storing someone else's
+later, but it's (current year), there is no excuse to be storing someone else's
 password.
 
 ## /etc/shadow
